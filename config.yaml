@@ -1,0 +1,20 @@
+llm_profiles:
+  codeact:
+    provider: OpenRouter
+    model: deepseek/deepseek-chat
+    temperature: 0.2
+
+  manager:
+    provider: OpenRouter
+    model: deepseek/deepseek-chat
+    temperature: 0.2
+
+  executor:
+    provider: OpenRouter
+    model: deepseek/deepseek-chat
+    temperature: 0.2
+
+  app_opener:
+    provider: OpenRouter
+    model: deepseek/deepseek-chat
+    temperature: 0.2
